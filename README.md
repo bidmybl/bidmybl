@@ -1,16 +1,62 @@
-## Hi there 👋
+# Hi, I'm Denis 👋
 
-<!--
-**bidmybl/bidmybl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Go Backend Developer | Intern / Junior
 
-Here are some ideas to get you started:
+Computer Science student focused on backend development with Go.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently building backend services and deepening my knowledge of databases, networking, concurrency, and software engineering fundamentals.
+
+---
+
+### Featured Project
+
+**[API Health Monitor](https://github.com/bidmybl/api-health-monitor)**
+
+A Go backend service for monitoring HTTP endpoint availability.
+
+- REST API and PostgreSQL
+- Concurrent health checks with a worker pool
+- PostgreSQL advisory locks
+- SSRF protection
+- Unit and integration tests
+- Docker and GitHub Actions CI
+
+---
+
+### Tech Stack
+
+**Languages & Backend**
+
+- Go
+- SQL
+- HTTP / REST
+
+**Databases**
+
+- PostgreSQL
+- pgx / pgxpool
+
+**Tools & Infrastructure**
+
+- Linux
+- Docker / Docker Compose
+- Git / GitHub Actions
+- VS Code
+
+---
+
+### Currently Learning
+
+- Advanced Go and concurrency
+- TCP/IP, DNS and TLS
+- Authentication and authorization
+- Web application security
+- PostgreSQL internals and performance
+
+---
+
+### Let's Connect
+
+- GitHub: [@bidmybl](https://github.com/bidmybl)
+- Telegram: @bidmybl
+- VK: vk.ru/bidmybl
