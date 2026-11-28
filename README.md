@@ -25,11 +25,13 @@ A Go backend service for monitoring HTTP endpoint availability.
 
 ### Tech Stack
 
-**Languages & Backend**
-
+**Primary Languages**
 - Go
 - SQL
-- HTTP / REST
+
+**Additional Languages**
+- C / C++
+- Python
 
 **Databases**
 
