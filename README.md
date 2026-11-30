@@ -23,6 +23,12 @@ A Go backend service for monitoring HTTP endpoint availability.
 
 ---
 
+### Resume
+
+[View my CV (PDF)](https://drive.google.com/file/d/1feENTsdUWaOgkvb8wGgwcUAdW6teUOQB/view?usp=sharing)
+
+---
+
 ### Tech Stack
 
 **Primary Languages**
