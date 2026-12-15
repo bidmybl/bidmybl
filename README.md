@@ -29,7 +29,7 @@ I enjoy building practical software, exploring how systems work under the hood a
 ### Backend & Infrastructure
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,redis,docker,git,linux,bash" />
+  <img src="https://skillicons.dev/icons?i=postgres,redis,docker,git,linux,bash,nginx" />
 </p>
 
 **Currently exploring:** gRPC, distributed systems, backend architecture and AI engineering.
@@ -52,20 +52,23 @@ A backend service for monitoring endpoint availability and response times.
 
 ### 🧩 [CollabSpace](https://github.com/bidmybl/collab-space)
 
-An educational backend project exploring the architecture of a collaborative workspace platform.
+A collaborative workspace backend built with Go, featuring workspace management, document collaboration and real-time communication.
 
-- Workspace management and user authentication.
-- PostgreSQL-backed data model and database migrations.
-- Redis integration and exploration of distributed communication.
-- Modular backend architecture with room for future real-time features.
+- Secure authentication with JWT RS256, refresh token rotation and CSRF protection.
+- Workspace management, invitations and role-based access control.
+- Document CRUD with optimistic concurrency control.
+- Real-time document events over WebSockets.
+- Redis-based presence tracking.
+- PostgreSQL persistence and NGINX reverse proxy.
+- OpenAPI documentation, automated tests and CI.
 
-**Stack:** Go · PostgreSQL · Redis · Docker · JWT
+**Stack:** Go · PostgreSQL · Redis · WebSocket · Docker · NGINX · OpenAPI
 
 ---
 
 ## 🎓 Academic Projects
 
-**HSE University — Computer Science and Technologies**
+**HSE University - Computer Science and Technologies**
 
 A collection of collaborative university projects and laboratory work. These projects let me explore different areas of computer science beyond my main backend stack.
 
@@ -84,10 +87,6 @@ Java assignments covering object-oriented programming, core language concepts an
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=bidmybl&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bidmybl&layout=compact&hide_border=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bidmybl&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
