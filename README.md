@@ -2,6 +2,8 @@
 
 ### Go Backend Developer | Computer Science Student
 
+📄 [View My CV (PDF)](./assets/Denis_Shemarov_CV_RU.pdf)
+
 I'm a Computer Science student at **HSE University**, interested in backend engineering, distributed systems and AI.
 
 I enjoy building practical software, exploring how systems work under the hood and improving my engineering skills through personal and academic projects.
