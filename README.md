@@ -1,70 +1,98 @@
-# Hi, I'm Denis 👋
+# Hey, I'm Denis 👋
 
-### Go Backend Developer | Intern / Junior
+### Go Backend Developer | Computer Science Student
 
-Computer Science student focused on backend development with Go.
+I'm a Computer Science student at **HSE University**, interested in backend engineering, distributed systems and AI.
 
-Currently building backend services and deepening my knowledge of databases, networking, concurrency, and software engineering fundamentals.
-
----
-
-### Featured Project
-
-**[API Health Monitor](https://github.com/bidmybl/api-health-monitor)**
-
-A Go backend service for monitoring HTTP endpoint availability.
-
-- REST API and PostgreSQL
-- Concurrent health checks with a worker pool
-- PostgreSQL advisory locks
-- SSRF protection
-- Unit and integration tests
-- Docker and GitHub Actions CI
+I enjoy building practical software, exploring how systems work under the hood and improving my engineering skills through personal and academic projects.
 
 ---
 
-### Resume
+## 🔍 About Me
 
-[View my CV (PDF)](https://drive.google.com/file/d/1feENTsdUWaOgkvb8wGgwcUAdW6teUOQB/view?usp=sharing)
-
----
-
-### Tech Stack
-
-**Primary Languages**
-- Go
-- SQL
-
-**Additional Languages**
-- C / C++
-- Python
-
-**Databases**
-
-- PostgreSQL
-- pgx / pgxpool
-
-**Tools & Infrastructure**
-
-- Linux
-- Docker / Docker Compose
-- Git / GitHub Actions
-- VS Code
+- 🎓 Computer Science student at **HSE University**
+- 🐹 Focused on **Go backend development**
+- ⚙️ Interested in databases, system design and distributed systems
+- 🤖 Exploring the intersection of **Backend Engineering and AI**
+- 🧪 Learning through hands-on projects, experiments and collaborative development
 
 ---
 
-### Currently Learning
+## 🛠️ Tech Stack
 
-- Advanced Go and concurrency
-- TCP/IP, DNS and TLS
-- Authentication and authorization
-- Web application security
-- PostgreSQL internals and performance
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=go,cpp,python,java" />
+</p>
+
+### Backend & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,redis,docker,git,linux,bash" />
+</p>
+
+**Currently exploring:** gRPC, distributed systems, backend architecture and AI engineering.
 
 ---
 
-### Let's Connect
+## 🚀 Current Projects
+
+### 🔗 [API Health Monitor](https://github.com/bidmybl/api-health-monitor)
+
+A backend service for monitoring endpoint availability and response times.
+
+- Periodic health checks with a concurrent worker pool.
+- PostgreSQL storage for monitoring results and history.
+- Protection against SSRF and unsafe network targets.
+- Scheduler coordination using PostgreSQL advisory locks.
+- Docker-based development environment and automated CI.
+
+**Stack:** Go · PostgreSQL · Docker · pgx · GitHub Actions
+
+### 🧩 [CollabSpace](https://github.com/bidmybl/collab-space)
+
+An educational backend project exploring the architecture of a collaborative workspace platform.
+
+- Workspace management and user authentication.
+- PostgreSQL-backed data model and database migrations.
+- Redis integration and exploration of distributed communication.
+- Modular backend architecture with room for future real-time features.
+
+**Stack:** Go · PostgreSQL · Redis · Docker · JWT
+
+---
+
+## 🎓 Academic Projects
+
+**HSE University — Computer Science and Technologies**
+
+A collection of collaborative university projects and laboratory work. These projects let me explore different areas of computer science beyond my main backend stack.
+
+### 🖥️ [HSE_ACOS_Lab](https://github.com/R1sen13/HSE_ACOS_Lab)
+
+Systems-oriented laboratory work focused on low-level programming concepts, client-server communication and concurrent request handling.
+
+### ☕ [HSE_Java_Labs](https://github.com/R1sen13/HSE_Java_Labs)
+
+Java assignments covering object-oriented programming, core language concepts and practical software implementation.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bidmybl&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bidmybl&layout=compact&hide_border=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bidmybl&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 📫 Contact
 
 - GitHub: [@bidmybl](https://github.com/bidmybl)
-- Telegram: @bidmybl
-- VK: vk.ru/bidmybl
+- Telegram: [@bidmybl](https://t.me/bidmybl)
