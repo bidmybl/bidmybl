@@ -96,3 +96,4 @@ Java assignments covering object-oriented programming, core language concepts an
 
 - GitHub: [@bidmybl](https://github.com/bidmybl)
 - Telegram: [@bidmybl](https://t.me/bidmybl)
+- Email: bidmyblood07@gmail.com
