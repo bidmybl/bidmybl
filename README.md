@@ -2,7 +2,7 @@
 
 ### Go Backend Developer | Computer Science Student
 
-📄 [View My CV (PDF)](./assets/Denis_Shemarov_CV.pdf)
+📄 **CV:** [Russian](./assets/Denis_Shemarov_CV_RU.pdf) · [English](./assets/Denis_Shemarov_CV_EN.pdf)
 
 I'm a Computer Science student at **HSE University**, interested in backend engineering, distributed systems and AI.
 
