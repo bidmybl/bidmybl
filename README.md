@@ -84,15 +84,6 @@ Java assignments covering object-oriented programming, core language concepts an
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bidmybl&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bidmybl&layout=compact&hide_border=true&theme=tokyonight" />
-</p>
-
----
-
 ## 📫 Contact
 
 - GitHub: [@bidmybl](https://github.com/bidmybl)
